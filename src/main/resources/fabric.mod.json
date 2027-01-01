@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "targethud",
+  "version": "${version}",
+  "name": "TargetHUD",
+  "description": "Shows the name and health of the entity you look at.",
+  "authors": ["Mr Boouss"],
+  "icon": "assets/targethud/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.mj.targethud.TargetHudMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
